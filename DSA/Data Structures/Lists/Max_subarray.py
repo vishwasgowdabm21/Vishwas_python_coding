@@ -11,5 +11,5 @@ def maxSubArray(nums):
                 maxSoFar = currentSum
                 
         return maxSoFar
-nums=[1,2,3,45,]
+nums=[1,2,3,45]
 print(maxSubArray(nums))
